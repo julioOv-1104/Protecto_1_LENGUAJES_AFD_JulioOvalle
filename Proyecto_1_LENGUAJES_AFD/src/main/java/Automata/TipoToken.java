@@ -1,0 +1,18 @@
+package Automata;
+
+public enum TipoToken {
+    IDENTIFICADOR,
+    ENTERO,
+    DECIMAL,
+    CADENA,
+    PALABRA_RESERVADA,
+    PUNTUACION,
+    AGRUPACION,
+    OPERADOR,
+    COMENTARIO_LINEA,
+    COMENTARIO_BLOQUE,
+    ESPACIO,
+    ERROR,
+    SALTO_LINEA,
+    ANALIZANDO;
+}
